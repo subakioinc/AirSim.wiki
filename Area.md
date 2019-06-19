@@ -26,18 +26,18 @@ class SurveyArea:
         self.waypoints = []
     
     def createArray(self):
-        if p1.x > p2.x:
-            self.StartX = p2.x 
-            self.EndX = p1.x 
+        if self.p1.x > self.p2.x:
+            self.StartX = self.p2.x
+            self.EndX = self.p1.x
         else:
-            self.StartX = p1.x 
-            self.EndX = p2.x        
-        if p1.y > p2.y :
-            self.StartY = p2.y 
-            self.EndY = p1.y 
+            self.StartX = self.p1.x
+            self.EndX = self.p2.x
+        if self.p1.y > self.p2.y :
+            self.StartY = self.p2.y 
+            self.EndY = self.p1.y 
         else:
-            self.StartY = p1.y 
-            self.EndY = p2.y
+            self.StartY = self.p1.y 
+            self.EndY = self.p2.y
         centerX_dis = self.size/2
         centerY_dis = self.size/2
         print("StartX: ", self.StartX, "StartY: ", self.StartY)
@@ -55,7 +55,6 @@ class SurveyArea:
                 curY = curY + self.size
             self.waypoints.append(temp_row)
             curX = curX + self.size
-        
 
 s = SurveyArea(p2, p1, 3)
 s.createArray()
